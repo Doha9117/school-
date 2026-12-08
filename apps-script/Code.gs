@@ -6,7 +6,7 @@
  */
 
 // config.js 의 TOKEN 과 같은 값으로 바꾸세요.
-var SECRET_TOKEN = 'CHANGE_ME';
+var SECRET_TOKEN = '12345qwert';
 var SHEET_EVENTS = 'events';
 
 var EVENT_HEADER = ['event_id', 'server_time', 'participant_no', 'grp', 'type', 'client_time', 'payload_json'];
